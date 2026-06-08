@@ -1,0 +1,64 @@
+{
+  "prompts": [
+    {
+      "id": 1,
+      "title": "YouTubeサムネ風・リッチ考察系",
+      "category": "アイキャッチ",
+      "tags": ["サムネイル", "YouTube", "考察"],
+      "image": "images/youtube_thumbnail_kousatsu_01.png",
+      "prompt": "Japanese YouTube thumbnail aesthetic, 16:9 aspect ratio.\nRight side: [ここに人物の特徴を入れる。例：A highly realistic anime style middle-aged Japanese man with glasses, looking serious with his hand on his chin.]\nBackground: [ここに背景の指定を入れる。例：Dark magical fantasy background with glowing purple lights, floating pixelated question marks.]\nLighting: Dramatic lighting, glowing neon effects, high contrast.\nStyle: Premium information product aesthetic, highly detailed, vibrant colors, dynamic composition.\nText overlay: Massive, bold, highly stylized Japanese text reading \"[ここにタイトル文字を入れる]\". 3D metallic and neon glow effects on the text, perfectly integrated into the lighting.",
+      "tool": "ChatGPT / DALL-E",
+      "date": "2026-06-07"
+    },
+    {
+      "id": 2,
+      "title": "人物相関図テンプレート・サイバーパンク風",
+      "category": "図解",
+      "tags": ["相関図", "テンプレート", "サイバーパンク"],
+      "image": "images/relationship_diagram_template_01.png",
+      "prompt": "Character relationship diagram template, 16:9 aspect ratio, dark sci-fi background with subtle blue circuit patterns and corner decorations.\nTitle at top center: \"[ここにタイトルを入れる]\" in glowing white/pink neon text with diamond ornaments.\nCenter: Large circle with red neon glow border, labeled \"[中心人物の名前]\" below.\nLeft side: [人数]つの smaller circles stacked vertically with pink neon glow borders, labeled \"[人物名1]\", \"[人物名2]\", \"[人物名3]\". Pink arrows pointing from each circle toward center with \"[関係性ラベル]\" and [感情アイコン] symbols.\nRight side: Circles with blue/pink neon glow, connected to other characters with arrows and relationship labels.\nAll circles are empty (no character images inside, just dark gray fill) - this is a reusable layout template.\nStyle: Cyberpunk UI aesthetic, neon glow effects, dark navy/black background, futuristic tech frame borders.",
+      "tool": "ChatGPT / DALL-E",
+      "date": "2026-06-07"
+    },
+    {
+      "id": 3,
+      "title": "考察ポイント整理・テキスト＋人物構図",
+      "category": "イメージ",
+      "tags": ["ブログ記事", "考察", "テキスト入り"],
+      "image": "images/blog_image_kousatsu_01.png",
+      "prompt": "Blog article insert image, 16:9 aspect ratio.\nRight side: [ここに人物の特徴を入れる。例：A highly realistic anime-style character wearing medieval fantasy clothing, standing in a dark mystical forest, touching a cracked glass wall with a glowing red heart behind it.]\nLeft side: Dark background with ornate gold vintage frame borders (corner decorations).\nTop title: \"[ここにサブタイトルを入れる]\" in elegant font, followed by larger bold text: \"[ここにメインタイトルを入れる]\".\nBelow title: 3 stacked text blocks, each with a circular gold-bordered label on the left (\"[ラベル1]\", \"[ラベル2]\", \"[ラベル3]\") and 2 lines of explanation text to the right:\n- [ラベル1]: [説明テキスト1]\n- [ラベル2]: [説明テキスト2]\n- [ラベル3]: [説明テキスト3]\nStyle: Premium dark fantasy aesthetic, cinematic lighting, gold ornamental accents on black background, high contrast between text area and character area.",
+      "tool": "ChatGPT / DALL-E",
+      "date": "2026-06-07"
+    },
+    {
+      "id": 4,
+      "title": "キャラ左配置＋金箔テキスト・ダークファンタジー型",
+      "category": "アイキャッチ",
+      "tags": ["サムネイル", "YouTube", "左右分割", "ダークファンタジー"],
+      "image": "images/dark_fantasy_left_char_01.png",
+      "prompt": "Japanese YouTube thumbnail, 16:9 aspect ratio, left-right split composition.\nLeft side (40%): [ここにキャラクターの特徴を入れる。例：A photorealistic beautiful elf woman with long wavy golden blonde hair, pointed elf ears, green eyes, wearing an ornate purple and gold filigree dress, a purple rose hair accessory with gold dangling jewelry, looking directly at the camera with a gentle expression, one hand near her chest.]\nRight side (60%): Text overlay area.\nSubtitle at top right: \"[ここにサブタイトルを入れる。例：異世界おじさん]\" in small elegant white/gold text with decorative diamond ornaments on both sides.\nMain title below: Massive bold Japanese text reading \"[ここにメインタイトルを入れる。例：エルフの正体と真の目的]\" in luxurious gold leaf texture with slight 3D embossing effect. Text is stacked vertically in 3-4 lines for maximum impact.\nBackground: Dark enchanted forest with warm golden bokeh lights, faint castle silhouette in the far distance, scattered small crescent moon decorative elements.\nLighting: Dramatic cinematic side-lighting from the left, warm golden highlights on the character, soft rim light separating character from background.\nStyle: Premium dark fantasy aesthetic, photorealistic character rendering, rich color palette (deep purple, gold, dark green), luxurious gold accents throughout, high contrast between dark background and illuminated character.",
+      "tool": "ChatGPT / DALL-E",
+      "date": "2026-06-08"
+    },
+    {
+      "id": 5,
+      "title": "3段構成・横並びカード型パネル",
+      "category": "イメージ",
+      "tags": ["ブログ記事", "比較", "カード", "横並び"],
+      "image": "images/horizontal_cards_crossroads_01.png",
+      "prompt": "Blog article insert image, 16:9 aspect ratio, three-tier vertical layout.\nTop tier (20%): Bold title text reading \"[ここにタイトルを入れる。例：この『鈍感さ』はどう回収される？（3パターン）]\" in large cream/gold colored text, centered, with a thin ornamental gold line separator below. Dark background with subtle gold corner decorations.\nMiddle tier (40%): [ここに中央イメージの説明を入れる。例：A dark enchanted forest crossroads scene. A weathered stone signpost at the center where two magical paths diverge — one glowing purple to the left and one glowing golden to the right. Mystical atmosphere with floating lanterns and sparkles along each path.]\nBottom tier (40%): Three card panels arranged horizontally side by side, evenly spaced.\n- Left card: Ornate gold frame border, dark semi-transparent background. Circular emblem at top with letter \"[A]\" inside. Bold subtitle: \"[カードAタイトル。例：パターンA（王道）]\", diamond ornament divider, then description text: \"[カードA説明文]\"\n- Center card: Same frame style. Circular emblem with letter \"[B]\". Subtitle: \"[カードBタイトル]\", divider, description: \"[カードB説明文]\"\n- Right card: Same frame style. Circular emblem with letter \"[C]\". Subtitle: \"[カードCタイトル]\", divider, description: \"[カードC説明文]\"\nOverall style: Premium dark fantasy aesthetic, rich color palette (deep purple, gold, dark blue), ornate gold decorative borders and accents, cinematic atmosphere, high contrast between illuminated elements and dark background.",
+      "tool": "ChatGPT / DALL-E",
+      "date": "2026-06-08"
+    },
+    {
+      "id": 6,
+      "title": "4象限グリッド＋中央フォーカス・インフォグラフィック型",
+      "category": "イメージ",
+      "tags": ["ブログ記事", "まとめ", "インフォグラフィック", "4象限"],
+      "image": "images/quadrant_grid_center_focus_01.png",
+      "prompt": "Blog article infographic image, 16:9 aspect ratio, quadrant grid layout with center focal point.\nTop: Large bold title text reading \"[ここにメインタイトルを入れる。例：現在わかっている不気味な事実]\" in cream/gold text. Below it, smaller subtitle: \"[ここにサブタイトルを入れる。例：『異世界おじさん』考察ポイントを整理]\" with diamond ornaments.\nCenter: Large dark circular area with [ここに中心人物の特徴を入れる。例：a photorealistic middle-aged Japanese man with glasses, looking mysterious, touching magical energy]. Inside the circle, bold text reading \"[中央テキスト。例：おじさんを巡る4つの異常]\". Golden directional arrows radiating outward from the circle to each quadrant.\nFour quadrants arranged around the center:\n- Top-left [1]: Gold-bordered panel. Number \"1\" in circle. Title: \"[ポイント1タイトル]\". Small illustrative image: [ポイント1のイメージ説明]. Description: \"[ポイント1説明文]\"\n- Top-right [2]: Same style. Number \"2\". Title: \"[ポイント2タイトル]\". Image: [ポイント2イメージ]. Description: \"[ポイント2説明文]\"\n- Bottom-left [3]: Same style. Number \"3\". Title: \"[ポイント3タイトル]\". Image: [ポイント3イメージ]. Description: \"[ポイント3説明文]\"\n- Bottom-right [4]: Same style. Number \"4\". Title: \"[ポイント4タイトル]\". Image: [ポイント4イメージ]. Description: \"[ポイント4説明文]\"\nBottom banner: Ornate gold frame label \"[まとめラベル。例：共通する違和感]\" on the left, followed by conclusion text: \"[結論テキスト]\" with key words highlighted in gold.\nOverall style: Premium dark fantasy infographic aesthetic, dark purple/black background with golden star particles, ornate gold corner decorations, gold frame borders on each panel, cinematic lighting on center character, cohesive dark-and-gold color scheme.",
+      "tool": "ChatGPT / DALL-E",
+      "date": "2026-06-08"
+    }
+  ]
+}
